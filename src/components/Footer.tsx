@@ -38,13 +38,13 @@ export default function Footer() {
       <div className="mx-auto grid max-w-6xl gap-12 px-5 py-16 md:grid-cols-3 md:px-8 md:py-20">
         <div>
           <p className="font-display text-xl font-semibold">
-            Ceres Baumgarten Rost
+            Isadora Poggetti
           </p>
           <p className="mt-3 max-w-xs text-sm leading-relaxed text-cream/65">
-            Um espaço de escuta e cuidado.
+            Terapia com método, cuidado com você.
           </p>
           <p className="mt-6 text-xs font-medium uppercase tracking-wider text-cream/45">
-            CRP 07/16792
+            CRP 07/41867
           </p>
         </div>
 
@@ -85,22 +85,22 @@ export default function Footer() {
             <li className="inline-flex items-start gap-2.5">
               <MapPin className="mt-0.5 h-4 w-4 shrink-0" aria-hidden />
               <span>
-                Av. Nações Unidas, 2390, sala 403
+                Rua Napoleão Laureano
                 <br />
-                Centro, Novo Hamburgo, RS
+                Centro, Canoas - RS
                 <br />
-                93320-052
+                92010-190
               </span>
             </li>
             <li>
               <a
-                href="https://instagram.com/ceresrost"
+                href="https://instagram.com/psi.isadorapoggetti"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2.5 transition-colors hover:text-cream"
               >
                 <InstagramIcon className="h-4 w-4 shrink-0" />
-                @ceresrost
+                @psi.isadorapoggetti
               </a>
             </li>
           </ul>
@@ -109,7 +109,7 @@ export default function Footer() {
 
       <div className="border-t border-cream/10">
         <p className="mx-auto max-w-6xl px-5 py-5 text-center text-xs text-cream/40 md:px-8 md:text-left">
-          © 2026 Ceres Baumgarten Rost. Todos os direitos reservados.
+          © 2026 Isadora Poggetti — Todos os direitos reservados.
         </p>
       </div>
     </footer>

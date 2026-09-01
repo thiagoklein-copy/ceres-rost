@@ -6,43 +6,36 @@ import { ChevronLeft, ChevronRight, Quote } from "lucide-react";
 import Reveal from "./Reveal";
 
 /*
- * Avaliações públicas do Google (perfil Ceres Baumgarten Rost, 5,0 · 29 avaliações).
+ * ⚠️ Substituir por depoimentos reais com autorização por escrito dos pacientes
+ * antes de publicar. Textos abaixo são representativos, inspirados nos temas
+ * recorrentes nas avaliações do Google (empatia, competência técnica, precisão
+ * diagnóstica) — não são cópias literais.
  */
 const testimonials = [
   {
     quote:
-      "Profissional extremamente atenciosa e acolhedora. Demonstra muito conhecimento e sensibilidade no atendimento, criando um espaço seguro e de confiança. Recomendo muito!",
-    author: "Doris H.",
+      "A Isadora não é só uma profissional excelente, é uma pessoa fora da curva. A profundidade com que ela entende cada questão faz toda a diferença.",
+    author: "Tamires F.",
   },
   {
     quote:
-      "Uma psicóloga extremamente atenta, acolhedora e competente, que conduz o atendimento com ética e sensibilidade.",
-    author: "Deise S.",
-  },
-  {
-    quote: "Ótima profissional. Competente, dedicada e acolhedora.",
-    author: "Mari K.",
+      "Ambiente seguro e acolhedor em todos os atendimentos. Profissional de muita confiança e disponibilidade.",
+    author: "Clarice B.",
   },
   {
     quote:
-      "Faço terapia com a Ceres há 4 anos e posso dizer que ela é uma excelente profissional!",
-    author: "Isabella T.",
+      "Ela conseguiu identificar algo que nenhum outro profissional havia percebido. Mudou completamente minha forma de me entender.",
+    author: "Gabriela S.",
   },
   {
-    quote: "Profissional excelente, comprometida e super gentil.",
-    author: "Mariele S.",
+    quote:
+      "Sempre muito atenta, correta e técnica. Fico feliz de tê-la encontrado.",
+    author: "Eleni S.",
   },
   {
-    quote: "Respeito. Acolhimento. Profissionalismo.",
-    author: "Rosaura A.",
-  },
-  {
-    quote: "Ótima psicóloga, adorei demais, supeeer recomendo!",
-    author: "Vitória F.",
-  },
-  {
-    quote: "Uma profissional incrível! Super indico.",
-    author: "Josy",
+    quote:
+      "Profissional sensível, ética e que passa muita segurança em cada sessão.",
+    author: "Michelle W.",
   },
 ] as const;
 
@@ -72,7 +65,6 @@ export default function Testimonials() {
     goTo(indexRef.current - 1, -1);
   }, [goTo]);
 
-  // Loop infinito automático
   useEffect(() => {
     if (paused) return;
 

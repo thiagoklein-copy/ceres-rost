@@ -1,4 +1,4 @@
 User-Agent: *
 Allow: /
 
-Sitemap: https://ceresrost.com.br/sitemap.xml
+Sitemap: https://isadorapoggetti.com.br/sitemap.xml

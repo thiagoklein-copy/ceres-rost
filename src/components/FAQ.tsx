@@ -4,27 +4,27 @@ import { useId, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Plus } from "lucide-react";
 import Reveal from "./Reveal";
+import { WHATSAPP_DISPLAY } from "@/lib/whatsapp";
 
 const faqs = [
   {
-    question: "Como funciona a primeira sessão?",
+    question: "Como funciona a Terapia Cognitivo Comportamental?",
     answer:
-      "A primeira sessão é um momento de acolhimento e escuta inicial, onde conversamos sobre o que te trouxe até aqui e como podemos seguir juntos.",
+      "A TCC trabalha a relação entre pensamentos, emoções e comportamentos, com técnicas práticas e metas claras, sempre no seu ritmo.",
   },
   {
     question: "O atendimento é presencial ou online?",
     answer:
-      "Ofereço as duas modalidades: presencial no consultório em Novo Hamburgo ou online, conforme sua preferência e disponibilidade.",
+      "Ofereço as duas modalidades — presencial no consultório em Canoas ou online para qualquer lugar do mundo.",
   },
   {
-    question: "Você atende crianças pequenas?",
+    question: "Como funciona a Avaliação Psicológica?",
     answer:
-      "Sim, atendo crianças a partir de 2 anos, sempre em diálogo próximo com os responsáveis.",
+      "É um processo estruturado, com instrumentos validados cientificamente, que gera um laudo com maior clareza diagnóstica — indicado para crianças, adolescentes e adultos.",
   },
   {
     question: "Como faço para agendar uma consulta?",
-    answer:
-      "É só chamar no WhatsApp (51) 99664-7039. Respondo o quanto antes para combinarmos o melhor horário.",
+    answer: `É só chamar no WhatsApp ${WHATSAPP_DISPLAY} — respondo o quanto antes para combinarmos o melhor horário.`,
   },
 ] as const;
 

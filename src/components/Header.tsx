@@ -41,9 +41,9 @@ export default function Header() {
       <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-4 md:px-8">
         <a
           href="#topo"
-          className="font-display text-base font-semibold tracking-tight text-ink transition-opacity hover:opacity-70 md:text-lg"
+          className="font-display text-sm font-semibold tracking-tight text-ink transition-opacity hover:opacity-70 md:text-base"
         >
-          Ceres Baumgarten Rost
+          Isadora Poggetti — Psicóloga
         </a>
 
         <nav className="hidden items-center gap-7 lg:flex" aria-label="Principal">

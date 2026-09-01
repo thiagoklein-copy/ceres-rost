@@ -17,38 +17,40 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://ceresrost.com.br"),
+  metadataBase: new URL("https://isadorapoggetti.com.br"),
   title: {
     default:
-      "Ceres Baumgarten Rost | Psicóloga Clínica em Novo Hamburgo",
-    template: "%s | Ceres Baumgarten Rost",
+      "Isadora Poggetti | Psicóloga Clínica em Canoas — TCC e Avaliação Psicológica",
+    template: "%s | Isadora Poggetti",
   },
   description:
-    "Psicoterapia de orientação psicanalítica para crianças, adolescentes e adultos. 17 anos de experiência em Novo Hamburgo. CRP 07/16792. Atendimento presencial e online.",
+    "Psicoterapia baseada em evidências (TCC) para adolescentes e adultos e Avaliação Psicológica para todas as idades. Atendimento presencial em Canoas/RS e online. CRP 07/41867.",
   keywords: [
-    "psicóloga Novo Hamburgo",
-    "psicoterapia psicanalítica",
-    "terapia infantil",
-    "psicóloga crianças adolescentes adultos",
-    "Ceres Baumgarten Rost",
-    "Unipsico Vale dos Sinos",
+    "psicóloga Canoas",
+    "terapia cognitivo comportamental",
+    "TCC Canoas",
+    "avaliação psicológica",
+    "psicoterapia online",
+    "Isadora Poggetti",
+    "psicóloga adolescentes adultos",
   ],
-  authors: [{ name: "Ceres Baumgarten Rost" }],
+  authors: [{ name: "Isadora Poggetti" }],
   openGraph: {
     type: "website",
     locale: "pt_BR",
-    url: "https://ceresrost.com.br",
-    siteName: "Ceres Baumgarten Rost",
-    title: "Ceres Baumgarten Rost | Psicóloga Clínica em Novo Hamburgo",
+    url: "https://isadorapoggetti.com.br",
+    siteName: "Isadora Poggetti",
+    title:
+      "Isadora Poggetti | Psicóloga Clínica — TCC e Avaliação Psicológica",
     description:
-      "Um espaço de escuta para você se encontrar. Psicoterapia de orientação psicanalítica para crianças, adolescentes e adultos.",
+      "Perguntas certas abrem caminhos certos. Psicoterapia baseada em evidências e Avaliação Psicológica em Canoas ou online.",
     // TODO: adicionar /public/og-image.jpg (1200x630) com foto/marca real
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ceres Baumgarten Rost | Psicóloga Clínica",
+    title: "Isadora Poggetti | Psicóloga Clínica",
     description:
-      "Psicoterapia de orientação psicanalítica em Novo Hamburgo. Presencial e online.",
+      "Psicoterapia TCC e Avaliação Psicológica em Canoas. Presencial e online.",
   },
   robots: {
     index: true,

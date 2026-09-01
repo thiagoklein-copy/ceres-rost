@@ -8,7 +8,7 @@ const cards = [
   {
     icon: Clock,
     title: "Horário de Atendimento",
-    body: "Seg. a Sex., conforme agenda",
+    body: "Seg. a Sex., até às 20h",
     action: null,
   },
   {

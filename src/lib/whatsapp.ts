@@ -1,22 +1,22 @@
-export const WHATSAPP_NUMBER = "5551996647039";
-export const WHATSAPP_DISPLAY = "(51) 99664-7039";
+export const WHATSAPP_NUMBER = "5551996584632";
+export const WHATSAPP_DISPLAY = "(51) 99658-4632";
 
 export function buildWhatsAppUrl(text: string): string {
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
 }
 
 export const WHATSAPP_DEFAULT = buildWhatsAppUrl(
-  "Olá, Ceres! Gostaria de agendar uma consulta."
+  "Olá, Isadora! Gostaria de agendar uma consulta."
 );
 
 export const WHATSAPP_MESSAGES = {
-  agendar: "Olá, Ceres! Gostaria de agendar uma consulta.",
-  infantil:
-    "Olá, Ceres! Gostaria de saber mais sobre a psicoterapia infantil.",
-  adolescente:
-    "Olá, Ceres! Gostaria de saber mais sobre a psicoterapia para adolescentes.",
+  agendar: "Olá, Isadora! Gostaria de agendar uma consulta.",
   adulto:
-    "Olá, Ceres! Gostaria de saber mais sobre a psicoterapia para adultos.",
+    "Olá, Isadora! Gostaria de saber mais sobre a psicoterapia para adultos.",
+  adolescente:
+    "Olá, Isadora! Gostaria de saber mais sobre a psicoterapia para adolescentes.",
+  avaliacao:
+    "Olá, Isadora! Gostaria de saber mais sobre a avaliação psicológica.",
   primeiroContato:
-    "Olá, Ceres! Gostaria de tirar algumas dúvidas antes de agendar.",
+    "Olá, Isadora! Gostaria de tirar algumas dúvidas antes de agendar.",
 } as const;

@@ -5,9 +5,9 @@ import Reveal from "./Reveal";
 import { buildWhatsAppUrl } from "@/lib/whatsapp";
 
 const SEEKING_OPTIONS = [
-  "Psicoterapia Infantil",
   "Psicoterapia para Adolescente",
   "Psicoterapia para Adulto",
+  "Avaliação Psicológica",
   "Ainda não sei, quero conversar",
 ] as const;
 
@@ -51,7 +51,7 @@ export default function ContactForm() {
      */
 
     const message = [
-      "Olá, Ceres! Vim pelo site e gostaria de agendar uma conversa.",
+      "Olá, Isadora! Vim pelo site e gostaria de agendar uma conversa.",
       "",
       `Nome: ${name.trim()}`,
       `Telefone/WhatsApp: ${phone}`,

@@ -22,7 +22,7 @@ export default function WhatsAppButton() {
       href={WHATSAPP_DEFAULT}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Abrir conversa no WhatsApp com Ceres Baumgarten Rost"
+      aria-label="Abrir conversa no WhatsApp com Isadora Poggetti"
       className="fixed bottom-5 right-5 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-sage text-cream shadow-lift transition-colors hover:bg-[#6b7c60] md:bottom-7 md:right-7"
       initial={{ scale: 0, opacity: 0 }}
       animate={{ scale: 1, opacity: 1 }}

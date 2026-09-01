@@ -4,24 +4,30 @@ import { motion } from "framer-motion";
 import Reveal from "./Reveal";
 import { buildWhatsAppUrl, WHATSAPP_MESSAGES } from "@/lib/whatsapp";
 
+/*
+ * TODO: substituir "Sob consulta" pelos valores reais assim que Isadora confirmar os preços.
+ */
 const services = [
   {
-    title: "Psicoterapia Infantil",
+    title: "Psicoterapia para Adultos",
     description:
-      "Para crianças a partir de 2 anos. Um espaço lúdico e seguro para elaborar sentimentos, medos e fases do desenvolvimento, sempre em conversa com a família.",
-    wa: WHATSAPP_MESSAGES.infantil,
+      "Atendimento individual em TCC para quem busca entender padrões de pensamento, lidar com ansiedade, e desenvolver ferramentas práticas para o dia a dia.",
+    price: "Sob consulta",
+    wa: WHATSAPP_MESSAGES.adulto,
   },
   {
     title: "Psicoterapia para Adolescentes",
     description:
-      "Escuta sem julgamento para as questões da adolescência: identidade, relações, ansiedade e as transformações dessa fase.",
+      "Espaço de escuta e desenvolvimento para as questões próprias da adolescência, com abordagem prática e baseada em evidências.",
+    price: "Sob consulta",
     wa: WHATSAPP_MESSAGES.adolescente,
   },
   {
-    title: "Psicoterapia para Adultos",
+    title: "Avaliação Psicológica",
     description:
-      "Atendimento individual de orientação psicanalítica para quem busca autoconhecimento, elaboração de conflitos e mais qualidade de vida emocional.",
-    wa: WHATSAPP_MESSAGES.adulto,
+      "Processo de avaliação para crianças, adolescentes e adultos, com instrumentos validados cientificamente — útil para diagnósticos, laudos e maior clareza sobre questões emocionais e cognitivas.",
+    price: "Sob consulta",
+    wa: WHATSAPP_MESSAGES.avaliacao,
   },
 ] as const;
 
@@ -32,7 +38,7 @@ export default function Services() {
         <Reveal className="mx-auto max-w-2xl text-center">
           <p className="eyebrow">Atendimentos</p>
           <h2 className="heading-display">
-            Psicoterapia para cada momento da vida
+            Cuidado psicológico com base científica
           </h2>
         </Reveal>
 
@@ -54,11 +60,12 @@ export default function Services() {
                 {service.description}
               </p>
               <div className="mt-6 border-t border-ink/8 pt-5">
+                <p className="text-sm font-medium text-ink">{service.price}</p>
                 <a
                   href={buildWhatsAppUrl(service.wa)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-sm font-semibold text-terracotta transition-colors hover:text-[#a0553c]"
+                  className="mt-3 inline-flex text-sm font-semibold text-terracotta transition-colors hover:text-[#a0553c]"
                 >
                   Saiba mais →
                 </a>

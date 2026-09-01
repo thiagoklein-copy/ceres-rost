@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { MapPin, Clock, MessageCircle } from "lucide-react";
+import { MapPin, Monitor, MessageCircle } from "lucide-react";
 import {
   buildWhatsAppUrl,
   WHATSAPP_DISPLAY,
@@ -23,13 +23,13 @@ export default function Hero() {
           transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
         >
           <h1 className="font-display text-4xl font-semibold leading-[1.12] tracking-tight text-ink md:text-5xl lg:text-[3.35rem]">
-            Um espaço de escuta para você se encontrar
+            Perguntas certas abrem caminhos certos
           </h1>
 
           <p className="mt-6 max-w-lg text-base leading-relaxed text-ink-muted md:text-lg">
-            Psicoterapia de orientação psicanalítica para crianças, adolescentes
-            e adultos. Há 17 anos ajudando pessoas a compreenderem sua própria
-            história, com ética, acolhimento e profundidade.
+            Psicoterapia baseada em evidências para adolescentes e adultos, e
+            Avaliação Psicológica para todas as idades. Atendimento presencial
+            em Canoas ou online, de onde você estiver.
           </p>
 
           <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center">
@@ -53,10 +53,10 @@ export default function Hero() {
           <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:gap-8">
             <div className="flex items-center gap-2.5 text-sm text-ink-muted">
               <MapPin className="h-4 w-4 shrink-0 text-terracotta" aria-hidden />
-              <span>Centro, Novo Hamburgo, RS</span>
+              <span>Centro, Canoas - RS</span>
             </div>
             <div className="flex items-center gap-2.5 text-sm text-ink-muted">
-              <Clock className="h-4 w-4 shrink-0 text-terracotta" aria-hidden />
+              <Monitor className="h-4 w-4 shrink-0 text-terracotta" aria-hidden />
               <span>Atendimento presencial e online</span>
             </div>
           </div>
@@ -79,7 +79,7 @@ export default function Hero() {
           <div className="relative aspect-[4/5] overflow-hidden rounded-softer shadow-soft">
             <Image
               src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&q=80"
-              alt="Retrato profissional de psicóloga em tom acolhedor, placeholder até foto real de Ceres Baumgarten Rost"
+              alt="Retrato profissional de psicóloga em ambiente acolhedor, placeholder até foto real de Isadora Poggetti"
               fill
               priority
               sizes="(max-width: 768px) 90vw, 45vw"
